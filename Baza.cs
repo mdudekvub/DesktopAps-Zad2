@@ -16,10 +16,10 @@ namespace NotesApp {
             );
         }
 
-        private const string server = "sql.vub.zone,14330";
+        private const string server = ".\\SQLEXPRESS";
         // TODO: podesiti ispravnu bazu podataka
-        private const string baza = "";
+        private const string baza = "master";
         private const string korisnickoIme = "sa";
-        private const string lozinka = "VUBserver2020";
+        private const string lozinka = "lozinka";
     }
 }

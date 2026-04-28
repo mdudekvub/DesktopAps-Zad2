@@ -48,14 +48,43 @@ namespace NotesApp {
 
         public static Note GetNote(int id) {
             Note note = new Note();
+            string query = "SELECT * FROM Notes WHERE Id = @Id";
 
-            // TODO:
+            using (SqlConnection sqlConnection = new SqlConnection(Baza.KonekcijskiString())) {
+                using (SqlCommand command = new SqlCommand(query, sqlConnection)) {
+                    command.Parameters.AddWithValue("@Id", id);
+
+                    sqlConnection.Open();
+                    using (SqlDataReader reader = command.ExecuteReader()) {
+                        if (reader.Read()) {
+                            note = new Note(
+                                reader["Id"],
+                                reader["Content"],
+                                reader["Name"]
+                            );
+                        }
+                    }
+                }
+            }
 
             return note;
         }
 
         public static bool UpdateNote(Note note, string newContent) {
-            // TODO: 
+            string query = "UPDATE Notes SET Content = @Content WHERE Id = @Id";
+
+            using (SqlConnection sqlConnection = new SqlConnection(Baza.KonekcijskiString())) {
+                using (SqlCommand command = new SqlCommand(query, sqlConnection)) {
+                    command.Parameters.AddWithValue("@Content", newContent);
+                    command.Parameters.AddWithValue("@Id", note.Id);
+
+                    sqlConnection.Open();
+                    int result = command.ExecuteNonQuery();
+                    if (result < 0) {
+                        return false;
+                    }
+                }
+            }
             return true;
         }
     }

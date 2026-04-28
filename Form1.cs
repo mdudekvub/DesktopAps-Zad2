@@ -20,17 +20,21 @@ namespace NotesApp {
 
         private void btnNewNote_Click(object sender, EventArgs e) {
             Notes.AddNote(new Note("", tbNewNote.Text));
-            // TODO: refresh bilježaka
+                RefreshNotes();
         }
 
         private void RefreshNotes() {
             var notes = Notes.GetNotes();
-            // TODO: prikaz u listboxu
+            lbNotes.Items.Clear();
+            lbNotes.Items.AddRange(notes.ToArray());
+            lbNotes.SelectedIndex = 0;
+
         }
 
         private void lbNotes_MouseDoubleClick(object sender, MouseEventArgs e) {
             var note = Notes.GetNote(((Note)lbNotes.Items[lbNotes.SelectedIndex]).Id);
-            // TODO: prikaz dohvacene biljeske
+            tbNote.Text = note.Content;
+
         }
 
         private void btnSave_Click(object sender, EventArgs e) {

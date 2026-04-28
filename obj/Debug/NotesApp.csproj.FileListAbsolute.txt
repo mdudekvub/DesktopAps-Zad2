@@ -8,3 +8,13 @@ C:\Users\Katja\Source\Repos\notes-app\NotesApp\obj\Debug\NotesApp.csproj.Generat
 C:\Users\Katja\Source\Repos\notes-app\NotesApp\obj\Debug\NotesApp.csproj.CoreCompileInputs.cache
 C:\Users\Katja\Source\Repos\notes-app\NotesApp\obj\Debug\NotesApp.exe
 C:\Users\Katja\Source\Repos\notes-app\NotesApp\obj\Debug\NotesApp.pdb
+C:\Users\matijasmac\Documents\LV9\lab09-bazepodataka\bin\Debug\NotesApp.exe.config
+C:\Users\matijasmac\Documents\LV9\lab09-bazepodataka\bin\Debug\NotesApp.exe
+C:\Users\matijasmac\Documents\LV9\lab09-bazepodataka\bin\Debug\NotesApp.pdb
+C:\Users\matijasmac\Documents\LV9\lab09-bazepodataka\obj\Debug\NotesApp.csproj.AssemblyReference.cache
+C:\Users\matijasmac\Documents\LV9\lab09-bazepodataka\obj\Debug\NotesApp.Form1.resources
+C:\Users\matijasmac\Documents\LV9\lab09-bazepodataka\obj\Debug\NotesApp.Properties.Resources.resources
+C:\Users\matijasmac\Documents\LV9\lab09-bazepodataka\obj\Debug\NotesApp.csproj.GenerateResource.cache
+C:\Users\matijasmac\Documents\LV9\lab09-bazepodataka\obj\Debug\NotesApp.csproj.CoreCompileInputs.cache
+C:\Users\matijasmac\Documents\LV9\lab09-bazepodataka\obj\Debug\NotesApp.exe
+C:\Users\matijasmac\Documents\LV9\lab09-bazepodataka\obj\Debug\NotesApp.pdb
