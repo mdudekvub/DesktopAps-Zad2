@@ -87,5 +87,21 @@ namespace NotesApp {
             }
             return true;
         }
+
+        public static bool DeleteNote(Note note) {
+            string query = "DELETE FROM Notes WHERE Id = @Id";
+            using (SqlConnection sqlConnection = new SqlConnection(Baza.KonekcijskiString())) {
+                using (SqlCommand command = new SqlCommand(query, sqlConnection)) {
+                    command.Parameters.AddWithValue("@Id", note.Id);
+                    sqlConnection.Open();
+                    int result = command.ExecuteNonQuery();
+                    if (result < 0) {
+                        return false;
+                    }
+                }
+            }
+            return true;
+        }
+
     }
-}
+ }

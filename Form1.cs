@@ -20,7 +20,7 @@ namespace NotesApp {
 
         private void btnNewNote_Click(object sender, EventArgs e) {
             Notes.AddNote(new Note("", tbNewNote.Text));
-                RefreshNotes();
+            RefreshNotes();
         }
 
         private void RefreshNotes() {
@@ -42,6 +42,17 @@ namespace NotesApp {
             if (result == false) {
                 MessageBox.Show("Greška prilikom pohrane");
             }
+        }
+
+        private void btnDelete_Click(object sender, EventArgs e)
+        {
+            bool result = Notes.DeleteNote((Note)lbNotes.Items[lbNotes.SelectedIndex]);
+            if (result == false) {
+              MessageBox.Show("Greška prilikom brisanja");
+             }
+             RefreshNotes();
+            tbNote.Text = "";
+
         }
     }
 }

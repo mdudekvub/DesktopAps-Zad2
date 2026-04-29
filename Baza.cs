@@ -6,7 +6,8 @@ using System.Threading.Tasks;
 
 namespace NotesApp {
     class Baza {
-        public static string KonekcijskiString() {
+        public static string KonekcijskiString()
+        {
             return string.Format(
                 "Data Source = {0}; Initial Catalog = {1}; User ID = {2}; Password = {3}",
                 server,
@@ -16,10 +17,9 @@ namespace NotesApp {
             );
         }
 
-        private const string server = ".\\SQLEXPRESS";
-        // TODO: podesiti ispravnu bazu podataka
-        private const string baza = "master";
+        private const string server = "sql.vub.zone,14330";
+        private const string baza = "Zadaci-temp";
         private const string korisnickoIme = "sa";
-        private const string lozinka = "lozinka";
+        private const string lozinka = "yFxr3yPRxhc7iOvS8K6ZP2XkBEiP";
     }
 }
