@@ -6,8 +6,13 @@ using System.Threading.Tasks;
 
 namespace NotesApp {
     class Baza {
+
         public static string KonekcijskiString()
         {
+            string server = Environment.GetEnvironmentVariable("DB_SERVER");
+            string baza = Environment.GetEnvironmentVariable("DB_NAME");
+            string korisnickoIme = Environment.GetEnvironmentVariable("DB_USER");
+            string lozinka = Environment.GetEnvironmentVariable("DB_PASSWORD");
             return string.Format(
                 "Data Source = {0}; Initial Catalog = {1}; User ID = {2}; Password = {3}",
                 server,
@@ -16,10 +21,5 @@ namespace NotesApp {
                 lozinka
             );
         }
-
-        private const string server = "sql.vub.zone,14330";
-        private const string baza = "Zadaci-temp";
-        private const string korisnickoIme = "sa";
-        private const string lozinka = "yFxr3yPRxhc7iOvS8K6ZP2XkBEiP";
     }
 }
